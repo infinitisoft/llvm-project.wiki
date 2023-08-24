@@ -9,16 +9,16 @@ Example:
 
 ```
 //// OS MVP example ////
-// rd = OutputC (vector)
-// rs1 = InputA (vector)
-// rs2 = InputB (matrix)
+// rd = OutputC (vector 128x1)
+// rs1 = InputA (matrix 128x128)
+// rs2 = InputB (vector 128x1)
 // MVP OutputC = InputA * InputB
 // Two consecutive instructions
 1. mvp.l $rd $rs1 $rs2
-2. mvp.c $rd $rs1 $rs2
+2. mvp $rd $rs1 $rs2
 
-or a single instruction saving the result to $rd
-1. mvp $rd $rs1 $rs2
+//or a single instruction saving the result to $rd
+//1. mvp $rd $rs1 $rs2
 
 ```
 
